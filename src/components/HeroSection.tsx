@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import fawnLogo from '@/assets/fawn-logo.png';
 
 const HeroSection = () => {
   const handleNotifyClick = () => {
@@ -17,17 +16,9 @@ const HeroSection = () => {
       
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
-        <div className="mb-8 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-          <img 
-            src={fawnLogo} 
-            alt="Arctic Fawn Logo" 
-            className="w-40 h-40 mx-auto object-contain drop-shadow-2xl animate-float"
-          />
-        </div>
-        
         <h1 
-          className="font-playfair text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-foreground via-primary to-foreground bg-clip-text text-transparent animate-fade-in-up"
-          style={{ animationDelay: '0.4s' }}
+          className="font-playfair text-7xl md:text-9xl font-bold mb-6 bg-gradient-to-r from-foreground via-primary to-foreground bg-clip-text text-transparent animate-fade-in-up drop-shadow-2xl"
+          style={{ animationDelay: '0.2s' }}
         >
           Arctic Fawn
         </h1>
